@@ -1,0 +1,7 @@
+# Redirecciones para Netlify
+
+# Redirigir usuarios anónimos a la página de login
+/* /login.html 200
+
+# Redirigir después del login a la página principal
+/index.html /index.html 200
